@@ -1,0 +1,675 @@
+/* ========================================
+   VARIABLES
+======================================== */
+
+:root {
+  --paper: #faf8f3;
+  --ink: #262423;
+  --muted: #716b65;
+  --red: #bc262a;
+  --line: #dfd8ce;
+}
+
+
+/* ========================================
+   ESTILOS GENERALES
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #eae6df;
+  font-family: 'Titillium Web', sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg,
+iframe {
+  max-width: 100%;
+}
+
+.invitation {
+  width: min(100%, 980px);
+  margin: 0 auto;
+  background: var(--paper);
+  min-height: 100vh;
+  padding: 0 clamp(22px, 6vw, 72px);
+}
+
+
+/* ========================================
+   CABECERA Y LOGOTIPO
+======================================== */
+
+.masthead {
+  min-height: 72px;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+}
+
+.masthead .edition {
+  text-align: right;
+  grid-column: 3;
+  overflow-wrap: break-word;
+}
+
+.f1-logo {
+  grid-column: 2;
+  width: 58px;
+  height: auto;
+}
+
+
+/* ========================================
+   PORTADA
+======================================== */
+
+.hero-body {
+  text-align: center;
+  padding: clamp(54px, 9vw, 90px) 0 54px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  color: var(--red);
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  font-size: 19px;
+  font-weight: 400;
+  margin: 0 0 26px;
+}
+
+.eyebrow span {
+  width: 40px;
+  height: 1px;
+  background: var(--red);
+}
+
+/* ========================================
+   TIPOGRAFÍA
+======================================== */
+
+h1,
+h2,
+footer p {
+  font-family: 'Audiowide', sans-serif;
+  font-weight: 400;
+  -webkit-text-stroke: 0.5px var(--paper);
+}
+
+h1 {
+  font-size: clamp(32px, 6vw, 65px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(22px, 3vw, 30px);
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  margin: 0 0 17px;
+}
+
+.date {
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 0.07em;
+  margin: 19px 0 0;
+}
+
+.intro,
+.muted {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.intro {
+  max-width: 440px;
+  margin: 0 auto 25px;
+}
+
+
+/* ========================================
+   CIRCUITO FÓRMULA 1
+======================================== */
+
+
+/* ========================================
+   CIRCUITO FÓRMULA 1
+======================================== */
+
+.circuit {
+  width: 100%;
+  max-width: 420px;
+  margin: 30px auto;
+}
+
+.circuit svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+/* TRAZADO */
+
+.track-asphalt {
+  fill: none;
+  stroke: #343230;
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.track-sector {
+  fill: none;
+  stroke-width: 2.1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sector-1 {
+  stroke: #bc262a;
+}
+
+.sector-2 {
+  stroke: #4296b5;
+}
+
+.sector-3 {
+  stroke: #d8ad42;
+}
+
+
+/* NUMERACIÓN DE CURVAS */
+
+.track-corners text {
+  fill: var(--muted);
+  font-family: 'Titillium Web', sans-serif;
+  font-size: 9px;
+  font-weight: 400;
+  text-anchor: middle;
+}
+
+
+/* IDENTIDAD DEL CIRCUITO */
+
+.circuit-title {
+  fill: var(--ink);
+  font-family: 'Audiowide', sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-anchor: middle;
+}
+
+.circuit-year {
+  fill: var(--red);
+  font-family: 'Audiowide', sans-serif;
+  font-size: 9px;
+  letter-spacing: 4px;
+  text-anchor: middle;
+}
+
+
+/* PUNTO ANIMADO */
+
+.racing-dot {
+  fill: var(--red);
+  stroke: var(--paper);
+  stroke-width: 1.5;
+}
+
+
+/* TEXTO INFERIOR */
+
+.circuit-caption {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .racing-dot {
+    display: none;
+  }
+
+}
+
+/* ========================================
+   BOTONES
+======================================== */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  min-height: 50px;
+  max-width: 100%;
+  padding: 13px 22px;
+
+  background: var(--red);
+  color: white;
+  border: 1px solid var(--red);
+
+  text-align: center;
+  text-decoration: none;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+
+  transition: background 0.2s, color 0.2s;
+}
+
+.button:hover {
+  background: transparent;
+  color: var(--red);
+}
+
+.button:focus-visible,
+.text-link:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 5px;
+}
+
+
+/* ========================================
+   CONTENIDO PRINCIPAL
+======================================== */
+
+main {
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.details {
+  min-width: 0;
+  text-align: center;
+  padding: 44px clamp(16px, 4vw, 45px);
+}
+
+.details+.details {
+  border-left: 1px solid var(--line);
+}
+
+.section-label {
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 10px;
+  font-weight: 700;
+  margin: 0 0 18px;
+}
+
+.section-label span {
+  color: var(--red);
+  margin-right: 7px;
+}
+
+.venue {
+  font-weight: 600;
+  margin: 0 0 5px;
+}
+
+.muted {
+  margin: 0 auto 20px;
+  max-width: 360px;
+}
+
+
+/* ========================================
+   GOOGLE MAPS
+======================================== */
+
+.map-container {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin: 24px 0;
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.map-container iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 280px;
+  border: none;
+}
+
+
+/* ========================================
+   ENLACES Y CONFIRMACIÓN
+======================================== */
+
+.text-link {
+  display: inline-flex;
+  gap: 15px;
+  align-items: center;
+
+  color: var(--red);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+
+  border-bottom: 1px solid var(--red);
+  padding: 0 0 5px;
+}
+
+.rsvp .button {
+  margin-top: 1px;
+}
+
+
+/* ========================================
+   PIE DE PÁGINA
+======================================== */
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 30px 0 38px;
+  text-align: center;
+}
+
+footer p {
+  font-size: 24px;
+  margin: 0 0 8px;
+}
+
+footer small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+
+/* ========================================
+   BANDERA A CUADROS
+======================================== */
+
+.checkered {
+  display: block;
+  width: 48px;
+  height: 12px;
+  margin: 0 auto 15px;
+
+  background: conic-gradient(var(--ink) 25%,
+      var(--paper) 0 50%,
+      var(--ink) 0 75%,
+      var(--paper) 0);
+
+  background-size: 12px 12px;
+}
+
+/* ========================================
+   PROGRAMA DE LA BODA
+======================================== */
+
+.schedule {
+  padding: 55px 0;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+.schedule-intro {
+  color: var(--muted);
+  font-size: 16px;
+  margin: 0 0 40px;
+}
+
+
+/* LÍNEA TEMPORAL */
+
+.timeline {
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 65px 24px minmax(0, 1fr) 32px;
+  align-items: stretch;
+  gap: 12px;
+  min-height: 95px;
+}
+
+
+/* HORARIOS */
+
+.timeline-time {
+  padding-top: 22px;
+  color: var(--red);
+  font-family: 'Audiowide', sans-serif;
+  font-size: 14px;
+}
+
+
+/* LÍNEA Y PUNTOS */
+
+.timeline-marker {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.timeline-marker::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--red);
+}
+
+.timeline-marker::after {
+  content: "";
+  position: absolute;
+  top: 25px;
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--red);
+  border-radius: 50%;
+  background: var(--paper);
+}
+
+.timeline-item:first-child .timeline-marker::before {
+  top: 29px;
+}
+
+.timeline-item:last-child .timeline-marker::before {
+  bottom: auto;
+  height: 29px;
+}
+
+
+/* CONTENIDO DE CADA ETAPA */
+
+.timeline-content {
+  padding: 12px 0 24px;
+  min-width: 0;
+}
+
+.timeline-tag {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.timeline-content h3 {
+  margin: 0;
+  font-family: 'Titillium Web', sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.timeline-icon {
+  padding-top: 18px;
+  font-size: 23px;
+  text-align: center;
+  filter: grayscale(100%);
+}
+
+
+/* FINAL DEL PROGRAMA */
+
+.schedule-end {
+  margin-top: 30px;
+}
+
+.schedule-end p {
+  color: var(--muted);
+  font-size: 15px;
+  font-style: italic;
+}
+
+/* ========================================
+   RESPONSIVE - MÓVILES Y TABLETS
+======================================== */
+
+@media (max-width: 768px) {
+
+  .invitation {
+    width: 100%;
+    padding: 0 18px;
+  }
+
+  .masthead {
+    min-height: 64px;
+    font-size: 8px;
+    letter-spacing: 0.08em;
+    gap: 8px;
+  }
+
+  .f1-logo {
+    width: 46px;
+  }
+
+  .hero-body {
+    padding: 54px 0 42px;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    gap: 8px;
+  }
+
+  h1 {
+    font-size: clamp(34px, 10vw, 64px);
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .details {
+    padding: 36px 0;
+  }
+
+  .details+.details {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .button {
+    gap: 12px;
+    padding: 14px 18px;
+  }
+
+  .map-container {
+    width: 100%;
+  }
+
+  .map-container iframe {
+    height: 220px;
+  }
+
+  .schedule {
+    padding: 40px 0;
+  }
+
+  .timeline-item {
+    grid-template-columns: 52px 16px minmax(0, 1fr) 24px;
+    gap: 8px;
+    min-height: 85px;
+  }
+
+  .timeline-time {
+    font-size: 12px;
+  }
+
+  .timeline-content h3 {
+    font-size: 19px;
+  }
+
+  .timeline-tag {
+    font-size: 9px;
+  }
+
+  .timeline-icon {
+    font-size: 19px;
+  }
+
+  .schedule-intro {
+    margin-bottom: 25px;
+  }
+}
+
+/* ========================================
+   ACCESIBILIDAD
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .button {
+    transition: none;
+  }
+
+}
