@@ -51,6 +51,96 @@ iframe {
    CABECERA Y LOGOTIPO
 ======================================== */
 
+/* ========================================
+   MODAL DE BIENVENIDA
+======================================== */
+
+.welcome-modal {
+  width: calc(100% - 32px);
+  max-width: 420px;
+  padding: 40px 25px;
+  margin: auto;
+
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+
+  text-align: center;
+}
+
+.welcome-modal::backdrop {
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(5px);
+}
+
+.welcome-modal h2 {
+  font-size: 24px;
+}
+
+.welcome-modal p {
+  color: var(--muted);
+}
+
+.welcome-modal input {
+  width: 100%;
+  padding: 14px;
+  margin: 15px 0;
+
+  background: transparent;
+  border: 1px solid var(--line);
+
+  font-family: 'Titillium Web', sans-serif;
+  font-size: 16px;
+  text-align: center;
+}
+
+.welcome-modal input:focus {
+  outline: 1px solid var(--red);
+}
+
+.welcome-modal .button {
+  width: 100%;
+  cursor: pointer;
+}
+
+
+/* SEMÁFORO F1 */
+
+.starting-lights {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 30px;
+}
+
+.starting-lights span {
+  display: block;
+  width: 28px;
+  height: 28px;
+
+  border: 5px solid #262423;
+  border-radius: 50%;
+  background: var(--red);
+
+  transition: background 0.2s ease;
+}
+
+.starting-lights.lights-out span {
+  background: #383838;
+}
+
+
+/* SALUDO PERSONALIZADO */
+
+#guest-welcome {
+  font-family: 'Titillium Web', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--red);
+  margin: 20px 0;
+}
+
 .masthead {
   min-height: 72px;
   border-bottom: 1px solid var(--line);

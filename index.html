@@ -4,11 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <p id="guest-welcome" hidden></p>
   <title>Nuestra boda | 23 de octubre de 2027</title>
   <meta name="description" content="Nos casamos el 23 de octubre de 2027. Nos encantaría celebrarlo contigo.">
   <link rel="stylesheet" href="styles.css">
   <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Titillium+Web:wght@300;400;600;700&display=swap"
     rel="stylesheet">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -273,5 +275,31 @@
     </footer>
   </div>
 </body>
+
+<dialog id="welcome-modal" class="welcome-modal">
+
+  <div class="starting-lights">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <h2>Todo listo para la salida</h2>
+
+  <p>¿Quién nos acompaña en esta carrera?</p>
+
+  <form id="welcome-form">
+
+    <input type="text" id="guest-input" placeholder="Tu nombre" aria-label="Tu nombre" maxlength="60" required>
+
+    <button type="submit" class="button">
+      Comenzar la carrera
+    </button>
+    <p id="guest-welcome" hidden></p>
+  </form>
+
+</dialog>
 
 </html>
